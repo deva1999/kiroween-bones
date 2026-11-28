@@ -1,0 +1,4 @@
+/* WarungLedger accents — warm orange/amber over the Bones base.
+   Layout comes entirely from base.css; this file only recolors. */
+.btn.primary { background: #d97a16; border-color: #d97a16; }
+.btn.primary:active { background: #b9650f; border-color: #b9650f; }

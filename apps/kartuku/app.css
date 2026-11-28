@@ -1,0 +1,8 @@
+/* KartuKu app.css — accents only.
+   Layout, spacing and controls all come from ../../bones/base.css. */
+
+/* Blue/violet primary accent, overriding the base green. */
+.btn.primary { background: #4a5fc1; border-color: #4a5fc1; }
+
+/* Soft tint while a review card is flipped to its back side. */
+.big-flip.flipped { background: #eceefb; border-color: #c3cbf2; }
