@@ -51,5 +51,5 @@ dependency-free, so every line can be read and verified in the repository.
 bones/                 the skeleton (core.js, base.css, README.md)
 apps/warung-ledger/    proof app 1
 apps/kartuku/          proof app 2
-.kiro/                 specs, steering, hooks
+.kiro/                 specs, steering
 ```
