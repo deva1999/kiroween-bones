@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bones — one skeleton, two apps</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 2.5rem 1rem 3rem;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: #f6f3ec; color: #23201a;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #17150f; color: #ece7da; }
+    .card { background: #221f17 !important; border-color: #3a3527 !important; }
+    .card p { color: #b9b2a0 !important; }
+    a.btn { color: #17150f !important; }
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  .bone { font-size: 2.6rem; line-height: 1; }
+  h1 { font-size: 2rem; margin: 0.6rem 0 0.4rem; }
+  .tagline { font-size: 1.05rem; color: #6b6455; margin: 0 0 2rem; }
+  @media (prefers-color-scheme: dark) { .tagline { color: #a49c88; } }
+  .card {
+    display: block; text-decoration: none; color: inherit;
+    background: #fffdf8; border: 1px solid #ddd5c2; border-radius: 14px;
+    padding: 1.4rem 1.5rem; margin-bottom: 1.1rem;
+  }
+  .card:hover { border-color: #b39b5e; }
+  .card h2 { margin: 0 0 0.35rem; font-size: 1.35rem; }
+  .card p { margin: 0 0 0.9rem; color: #57523f; line-height: 1.5; }
+  a.btn {
+    display: inline-block; background: #b39b5e; color: #fffdf8;
+    padding: 0.55rem 1.1rem; border-radius: 999px; font-weight: 600;
+    text-decoration: none; font-size: 0.95rem;
+  }
+  footer { margin-top: 2.2rem; font-size: 0.9rem; color: #8a8271; line-height: 1.6; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <div class="bone" aria-hidden="true">🦴</div>
+  <h1>Bones — one skeleton, two apps</h1>
+  <p class="tagline">A tiny dependency-free web skeleton (~120 lines: store, persistence, hash routing, DOM helper) that grows two completely different apps without changing a single line of itself. Built for Kiroween 2026, Skeleton Crew category. Both apps run fully offline — try them live:</p>
+
+  <a class="card" href="apps/warung-ledger/">
+    <h2>🍚 WarungLedger</h2>
+    <p>A daily sales &amp; expense ledger for Indonesian small food-stall (warung) sellers — record income and expenses in integer rupiah, see the day's balance at a glance, and browse any past day.</p>
+    <span class="btn">Open WarungLedger →</span>
+  </a>
+
+  <a class="card" href="apps/kartuku/">
+    <h2>🃏 KartuKu</h2>
+    <p>A spaced-repetition flashcard app for memorising vocabulary — flip a card, grade yourself again / good / easy, and the next review is scheduled automatically, from ten minutes to thirty days.</p>
+    <span class="btn">Open KartuKu →</span>
+  </a>
+
+  <footer>
+    Source &amp; the full spec-driven build record (the <em>.kiro/</em> folder):
+    <a href="https://github.com/deva1999/kiroween-bones">github.com/deva1999/kiroween-bones</a>
+  </footer>
+</main>
+</body>
+</html>
